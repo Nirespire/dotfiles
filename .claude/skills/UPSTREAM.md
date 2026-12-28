@@ -8,9 +8,9 @@ To track or untrack a skill, change `skills.list` and re-run `./sync-skills.sh`.
 |---|---|
 | Upstream | [`mattpocock/skills`](https://github.com/mattpocock/skills) |
 | Ref | `main` |
-| Commit | [`5beb35b`](https://github.com/mattpocock/skills/commit/5beb35b040e3de97e54fa9e386d7e42d15c295c2) |
-| Plugin version | `1.3.1` |
-| Upstream commit date | 2026-10-19 |
+| Commit | [`558baad`](https://github.com/mattpocock/skills/commit/558baad362af1352fb24c7998d758ba15ed8d581) |
+| Plugin version | `1.3.2` |
+| Upstream commit date | 2026-12-28 |
 | Main flow | grill-with-docs → to-spec → to-tickets → implement → code-review |
 | Excluded | `agents/openai.yaml` — Codex harness manifests, unused by Claude |
 
